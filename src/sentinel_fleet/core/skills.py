@@ -1,4 +1,4 @@
-"""Skill Registry, Discovery & Governance Engine based on ellmos-ai/skills and ControlCenter-MCP."""
+"""Skill Registry, Discovery & Governance Engine based on open201miles/skills and ControlCenter-MCP."""
 
 import os
 import re
